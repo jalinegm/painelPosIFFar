@@ -1,0 +1,107 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.1.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "CY22SU11",
+      "reportVersionAtImport": {
+        "visual": "1.8.77",
+        "report": "2.0.77",
+        "page": "1.3.77"
+      },
+      "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "Accessible_City_park08275034977882822.json",
+      "reportVersionAtImport": {
+        "visual": "1.8.77",
+        "report": "2.0.77",
+        "page": "1.3.77"
+      },
+      "type": "RegisteredResources"
+    }
+  },
+  "objects": {
+    "section": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspacePane": [
+      {
+        "properties": {
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "true"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "publicCustomVisuals": [
+    "SmartFilterBySQLBI1458262140625",
+    "advancedtoggleswitch"
+  ],
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "CY22SU11",
+          "path": "BaseThemes/CY22SU11.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "Accessible_City_park08275034977882822.json",
+          "path": "Accessible_City_park08275034977882822.json",
+          "type": "CustomTheme"
+        },
+        {
+          "name": "Capa_pos_area_comprida_(1)5739976254027721.png",
+          "path": "Capa_pos_area_comprida_(1)5739976254027721.png",
+          "type": "Image"
+        },
+        {
+          "name": "filter_alt_off_24dp_B7E0C4_FIL24009298928310252.png",
+          "path": "filter_alt_off_24dp_B7E0C4_FIL24009298928310252.png",
+          "type": "Image"
+        },
+        {
+          "name": "icons8-x-249513000277868712.png",
+          "path": "icons8-x-249513000277868712.png",
+          "type": "Image"
+        },
+        {
+          "name": "Capa_pos_area_comprida_(6)7917448756960391.png",
+          "path": "Capa_pos_area_comprida_(6)7917448756960391.png",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": true
+  }
+}

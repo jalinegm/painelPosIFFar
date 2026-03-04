@@ -1,0 +1,2302 @@
+cultureInfo pt-BR
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "unidade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "unidade"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "unidade": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "unidade.co_unidade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "unidade",
+			          "ConceptualProperty": "CO_UNIDADE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "co unidade": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "CO_UNIDADE": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "unidade.no_unidade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "unidade",
+			          "ConceptualProperty": "NO_UNIDADE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "no unidade": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "NO_UNIDADE": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "number unidade": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "Campus": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "unidade.país": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "unidade",
+			          "ConceptualProperty": "PAÍS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "país": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "country": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Location"
+			    },
+			    "unidade.estado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "unidade",
+			          "ConceptualProperty": "ESTADO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "estado": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "state or province": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        }
+			      ],
+			      "SemanticType": "Location"
+			    },
+			    "unidade.cidade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "unidade",
+			          "ConceptualProperty": "CIDADE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cidade": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "city": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "Município": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ],
+			      "SemanticType": "Location"
+			    },
+			    "pos_graduacao": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posGraduacao"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "pos graduacao": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "posGraduacao": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "pos_graduacao.unidade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posGraduacao",
+			          "ConceptualProperty": "UNIDADE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "unidade": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "pos_graduacao.curso": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posGraduacao",
+			          "ConceptualProperty": "CURSO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "curso": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Nome do Curso": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "pos_graduacao.modalidade": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posGraduacao",
+			          "ConceptualProperty": "MODALIDADE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "modalidade": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "pos_graduacao.vaga": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posGraduacao",
+			          "ConceptualProperty": "VAGAS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "vaga": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "pos_graduacao.inscrito": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posGraduacao",
+			          "ConceptualProperty": "INSCRITOS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "inscrito": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "pos_graduacao.inscritos_por_vaga": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posGraduacao",
+			          "ConceptualProperty": "INSCRITOS POR VAGA"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "inscritos por vaga": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "inscrito por vaga": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        }
+			      ]
+			    },
+			    "pos_graduacao.confirmado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posGraduacao",
+			          "ConceptualProperty": "CONFIRMADOS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "confirmado": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "pos_graduacao.docente": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posGraduacao",
+			          "ConceptualProperty": "DOCENTES"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "docente": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "pos_graduacao.polo_ead": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posGraduacao",
+			          "ConceptualProperty": "POLO EAD"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "polo ead": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "pos_graduacao.semestre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posGraduacao",
+			          "ConceptualProperty": "SEMESTRE"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "semestre": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "pos_graduacao.carga_horária_h": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posGraduacao",
+			          "ConceptualProperty": "CARGA HORÁRIA (H)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "carga horária (h)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "carga horária": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "pos_graduacao.egresso": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posGraduacao",
+			          "ConceptualProperty": "EGRESSOS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "egresso": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "pos_graduacao.ps_complementar": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posGraduacao",
+			          "ConceptualProperty": "PS COMPLEMENTAR"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ps complementar": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "PS Complementar?": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "pos_graduacao.curso_ativo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posGraduacao",
+			          "ConceptualProperty": "CURSO ATIVO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "curso ativo": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "pos_graduacao.ano_de_ingresso": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posGraduacao",
+			          "ConceptualProperty": "ANO DE INGRESSO"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ano de ingresso": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "year": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "Ano": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "pos_graduacao.ano_de_ingresso.hierarquia_de_data": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posGraduacao",
+			          "VariationSource": "ANO DE INGRESSO",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hierarquia de data": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hierarquia de information": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de fact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de info": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de statistic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de document": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "hierarquia de figure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "hierarquia de record": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "pos_graduacao.ano_de_ingresso.ano": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posGraduacao",
+			          "VariationSource": "ANO DE INGRESSO",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Ano"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ano": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "pos_graduacao.ano_de_ingresso.trimestre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posGraduacao",
+			          "VariationSource": "ANO DE INGRESSO",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Trimestre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "trimestre": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "pos_graduacao.ano_de_ingresso.mê": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posGraduacao",
+			          "VariationSource": "ANO DE INGRESSO",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Mês"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mê": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "pos_graduacao.ano_de_ingresso.dia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posGraduacao",
+			          "VariationSource": "ANO DE INGRESSO",
+			          "VariationSet": "Variation",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Dia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dia": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "pos_graduacao.cota": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posGraduacao",
+			          "ConceptualProperty": "COTAS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "cota": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Cotas": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "pos_graduacao.relação_candidato_vaga_pos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posGraduacao",
+			          "ConceptualProperty": "Relação Candidato/Vaga Pos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "relação candidato/vaga pos": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "relação candidato": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "relação candidato vaga pos": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "vaga pos": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "Inscritos por vaga": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        },
+			        {
+			          "Relação candidatos por vaga": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "pos_graduacao.ingressantes": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posGraduacao",
+			          "ConceptualProperty": "%ingressantes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "%ingressantes": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage ingressante": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "pct ingressante": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "% Ingressantes": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "pos_graduacao.concluintes": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posGraduacao",
+			          "ConceptualProperty": "%concluintes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "%concluintes": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage concluinte": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "pct concluinte": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "% Concluintes": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "campos_da_tabela": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Campos da Tabela"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "campos da tabela": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "campos_da_tabela.campos_da_tabela": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Campos da Tabela",
+			          "ConceptualProperty": "Campos da Tabela"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "campos da tabela": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "campos da tabela name": {
+			            "State": "Generated"
+			          }
+			        }
+			      ],
+			      "NameType": "Name"
+			    },
+			    "campos_da_tabela.campos_da_tabela_campos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Campos da Tabela",
+			          "ConceptualProperty": "Campos da Tabela Campos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "campos da tabela campos": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "campos_da_tabela.campos_da_tabela_pedido": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Campos da Tabela",
+			          "ConceptualProperty": "Campos da Tabela Pedido"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "campos da tabela pedido": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "pos_graduacao.nome_curso_curto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "posGraduacao",
+			          "ConceptualProperty": "Nome Curso Curto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nome curso curto": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "pos_graduacao_ano_de_ingresso_ano_has_pos_graduacao_ano_de_ingresso_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao.ano_de_ingresso.ano": {
+			          "Target": {
+			            "Entity": "pos_graduacao.ano_de_ingresso.ano"
+			          }
+			        },
+			        "pos_graduacao.ano_de_ingresso.trimestre": {
+			          "Target": {
+			            "Entity": "pos_graduacao.ano_de_ingresso.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao.ano_de_ingresso.ano"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.ano_de_ingresso.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "anos_have_trimestres"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao.ano_de_ingresso.trimestre"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.ano_de_ingresso.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_anos"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "pos_graduacao.ano_de_ingresso.trimestre"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "pos_graduacao.ano_de_ingresso.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_are_in_anos"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_ano_de_ingresso_hierarquia_de_data_has_pos_graduacao_ano_de_ingresso_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao.ano_de_ingresso.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "pos_graduacao.ano_de_ingresso.hierarquia_de_data"
+			          }
+			        },
+			        "pos_graduacao.ano_de_ingresso.dia": {
+			          "Target": {
+			            "Entity": "pos_graduacao.ano_de_ingresso.dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao.ano_de_ingresso.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.ano_de_ingresso.dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_dias"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_ano_de_ingresso_hierarquia_de_data_has_pos_graduacao_ano_de_ingresso_mê": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao.ano_de_ingresso.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "pos_graduacao.ano_de_ingresso.hierarquia_de_data"
+			          }
+			        },
+			        "pos_graduacao.ano_de_ingresso.mê": {
+			          "Target": {
+			            "Entity": "pos_graduacao.ano_de_ingresso.mê"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao.ano_de_ingresso.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.ano_de_ingresso.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_mê"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_ano_de_ingresso_hierarquia_de_data_has_pos_graduacao_ano_de_ingresso_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao.ano_de_ingresso.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "pos_graduacao.ano_de_ingresso.hierarquia_de_data"
+			          }
+			        },
+			        "pos_graduacao.ano_de_ingresso.trimestre": {
+			          "Target": {
+			            "Entity": "pos_graduacao.ano_de_ingresso.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao.ano_de_ingresso.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.ano_de_ingresso.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_trimestres"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_ano_de_ingresso_hierarquia_de_data_has_pos_graduacao_ano_de_ingresso_ano": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao.ano_de_ingresso.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "pos_graduacao.ano_de_ingresso.hierarquia_de_data"
+			          }
+			        },
+			        "pos_graduacao.ano_de_ingresso.ano": {
+			          "Target": {
+			            "Entity": "pos_graduacao.ano_de_ingresso.ano"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao.ano_de_ingresso.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.ano_de_ingresso.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_anos"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_ano_de_ingresso_has_hierarquia_de_data": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao.ano_de_ingresso": {
+			          "Target": {
+			            "Entity": "pos_graduacao.ano_de_ingresso"
+			          }
+			        },
+			        "pos_graduacao.ano_de_ingresso.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "pos_graduacao.ano_de_ingresso.hierarquia_de_data"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao.ano_de_ingresso"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.ano_de_ingresso.hierarquia_de_data"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "ano_de_ingressos_have_hierarquia_de_data"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_has_unidade": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao": {
+			          "Target": {
+			            "Entity": "pos_graduacao"
+			          }
+			        },
+			        "unidade": {
+			          "Target": {
+			            "Entity": "unidade"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao"
+			            },
+			            "Object": {
+			              "Role": "unidade"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "pos_graduacaos_have_unidades"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "unidade"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "unidades_have_pos_graduacaos"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_has_nome_curso_curto": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao": {
+			          "Target": {
+			            "Entity": "pos_graduacao"
+			          }
+			        },
+			        "pos_graduacao.nome_curso_curto": {
+			          "Target": {
+			            "Entity": "pos_graduacao.nome_curso_curto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.nome_curso_curto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "pos_graduacaos_have_nome_curso_curtos"
+			        }
+			      ]
+			    },
+			    "campos_da_tabela_has_campos_da_tabela": {
+			      "Binding": {
+			        "ConceptualEntity": "Campos da Tabela"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "campos_da_tabela": {
+			          "Target": {
+			            "Entity": "campos_da_tabela"
+			          }
+			        },
+			        "campos_da_tabela.campos_da_tabela": {
+			          "Target": {
+			            "Entity": "campos_da_tabela.campos_da_tabela"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "campos_da_tabela"
+			            },
+			            "Object": {
+			              "Role": "campos_da_tabela.campos_da_tabela"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "campos_da_tabelas_have_campos_da_tabelas"
+			        },
+			        {
+			          "Name": {
+			            "Subject": {
+			              "Role": "campos_da_tabela"
+			            },
+			            "Name": {
+			              "Role": "campos_da_tabela.campos_da_tabela"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "campos_da_tabelas_are_names_IDs_of_campos_da_tabelas"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_has_concluintes": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao": {
+			          "Target": {
+			            "Entity": "pos_graduacao"
+			          }
+			        },
+			        "pos_graduacao.concluintes": {
+			          "Target": {
+			            "Entity": "pos_graduacao.concluintes"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.concluintes"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "pos_graduacaos_have_concluintes"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_has_ingressantes": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao": {
+			          "Target": {
+			            "Entity": "pos_graduacao"
+			          }
+			        },
+			        "pos_graduacao.ingressantes": {
+			          "Target": {
+			            "Entity": "pos_graduacao.ingressantes"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.ingressantes"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "pos_graduacaos_have_ingressantes"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_has_relação_candidato_vaga_pos": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao": {
+			          "Target": {
+			            "Entity": "pos_graduacao"
+			          }
+			        },
+			        "pos_graduacao.relação_candidato_vaga_pos": {
+			          "Target": {
+			            "Entity": "pos_graduacao.relação_candidato_vaga_pos"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.relação_candidato_vaga_pos"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "pos_graduacaos_have_relação_candidato_vaga_pos"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_has_cota": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao": {
+			          "Target": {
+			            "Entity": "pos_graduacao"
+			          }
+			        },
+			        "pos_graduacao.cota": {
+			          "Target": {
+			            "Entity": "pos_graduacao.cota"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.cota"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "pos_graduacaos_have_cotas"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_has_ano_de_ingresso": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao": {
+			          "Target": {
+			            "Entity": "pos_graduacao"
+			          }
+			        },
+			        "pos_graduacao.ano_de_ingresso": {
+			          "Target": {
+			            "Entity": "pos_graduacao.ano_de_ingresso"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.ano_de_ingresso"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "pos_graduacaos_have_ano_de_ingressos"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_has_curso_ativo": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao": {
+			          "Target": {
+			            "Entity": "pos_graduacao"
+			          }
+			        },
+			        "pos_graduacao.curso_ativo": {
+			          "Target": {
+			            "Entity": "pos_graduacao.curso_ativo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.curso_ativo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "pos_graduacaos_have_curso_ativos"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_has_ps_complementar": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao": {
+			          "Target": {
+			            "Entity": "pos_graduacao"
+			          }
+			        },
+			        "pos_graduacao.ps_complementar": {
+			          "Target": {
+			            "Entity": "pos_graduacao.ps_complementar"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.ps_complementar"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "pos_graduacaos_have_ps_complementars"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_has_egresso": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao": {
+			          "Target": {
+			            "Entity": "pos_graduacao"
+			          }
+			        },
+			        "pos_graduacao.egresso": {
+			          "Target": {
+			            "Entity": "pos_graduacao.egresso"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.egresso"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "pos_graduacaos_have_egressos"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_has_carga_horária_h": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao": {
+			          "Target": {
+			            "Entity": "pos_graduacao"
+			          }
+			        },
+			        "pos_graduacao.carga_horária_h": {
+			          "Target": {
+			            "Entity": "pos_graduacao.carga_horária_h"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.carga_horária_h"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "pos_graduacaos_have_carga_horária_h"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_has_semestre": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao": {
+			          "Target": {
+			            "Entity": "pos_graduacao"
+			          }
+			        },
+			        "pos_graduacao.semestre": {
+			          "Target": {
+			            "Entity": "pos_graduacao.semestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.semestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "pos_graduacaos_have_semestres"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_has_polo_ead": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao": {
+			          "Target": {
+			            "Entity": "pos_graduacao"
+			          }
+			        },
+			        "pos_graduacao.polo_ead": {
+			          "Target": {
+			            "Entity": "pos_graduacao.polo_ead"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.polo_ead"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "pos_graduacaos_have_polo_eads"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_has_docente": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao": {
+			          "Target": {
+			            "Entity": "pos_graduacao"
+			          }
+			        },
+			        "pos_graduacao.docente": {
+			          "Target": {
+			            "Entity": "pos_graduacao.docente"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.docente"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "pos_graduacaos_have_docentes"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_has_confirmado": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao": {
+			          "Target": {
+			            "Entity": "pos_graduacao"
+			          }
+			        },
+			        "pos_graduacao.confirmado": {
+			          "Target": {
+			            "Entity": "pos_graduacao.confirmado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.confirmado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "pos_graduacaos_have_confirmados"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_has_inscritos_por_vaga": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao": {
+			          "Target": {
+			            "Entity": "pos_graduacao"
+			          }
+			        },
+			        "pos_graduacao.inscritos_por_vaga": {
+			          "Target": {
+			            "Entity": "pos_graduacao.inscritos_por_vaga"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.inscritos_por_vaga"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "pos_graduacaos_have_inscritos_por_vagas"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_has_inscrito": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao": {
+			          "Target": {
+			            "Entity": "pos_graduacao"
+			          }
+			        },
+			        "pos_graduacao.inscrito": {
+			          "Target": {
+			            "Entity": "pos_graduacao.inscrito"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.inscrito"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "pos_graduacaos_have_inscritos"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_has_vaga": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao": {
+			          "Target": {
+			            "Entity": "pos_graduacao"
+			          }
+			        },
+			        "pos_graduacao.vaga": {
+			          "Target": {
+			            "Entity": "pos_graduacao.vaga"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.vaga"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "pos_graduacaos_have_vagas"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_has_modalidade": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao": {
+			          "Target": {
+			            "Entity": "pos_graduacao"
+			          }
+			        },
+			        "pos_graduacao.modalidade": {
+			          "Target": {
+			            "Entity": "pos_graduacao.modalidade"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.modalidade"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "pos_graduacaos_have_modalidades"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_has_curso": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao": {
+			          "Target": {
+			            "Entity": "pos_graduacao"
+			          }
+			        },
+			        "pos_graduacao.curso": {
+			          "Target": {
+			            "Entity": "pos_graduacao.curso"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.curso"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "pos_graduacaos_have_cursos"
+			        }
+			      ]
+			    },
+			    "unidade_has_cidade": {
+			      "Binding": {
+			        "ConceptualEntity": "unidade"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "unidade": {
+			          "Target": {
+			            "Entity": "unidade"
+			          }
+			        },
+			        "unidade.cidade": {
+			          "Target": {
+			            "Entity": "unidade.cidade"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "unidade"
+			            },
+			            "Object": {
+			              "Role": "unidade.cidade"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "unidades_have_cidades"
+			        }
+			      ]
+			    },
+			    "unidade_has_estado": {
+			      "Binding": {
+			        "ConceptualEntity": "unidade"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "unidade": {
+			          "Target": {
+			            "Entity": "unidade"
+			          }
+			        },
+			        "unidade.estado": {
+			          "Target": {
+			            "Entity": "unidade.estado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "unidade"
+			            },
+			            "Object": {
+			              "Role": "unidade.estado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "unidades_have_estado"
+			        }
+			      ]
+			    },
+			    "unidade_has_país": {
+			      "Binding": {
+			        "ConceptualEntity": "unidade"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "unidade": {
+			          "Target": {
+			            "Entity": "unidade"
+			          }
+			        },
+			        "unidade.país": {
+			          "Target": {
+			            "Entity": "unidade.país"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "unidade"
+			            },
+			            "Object": {
+			              "Role": "unidade.país"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "unidades_have_país"
+			        }
+			      ]
+			    },
+			    "unidade_has_no_unidade": {
+			      "Binding": {
+			        "ConceptualEntity": "unidade"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "unidade": {
+			          "Target": {
+			            "Entity": "unidade"
+			          }
+			        },
+			        "unidade.no_unidade": {
+			          "Target": {
+			            "Entity": "unidade.no_unidade"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "unidade"
+			            },
+			            "Object": {
+			              "Role": "unidade.no_unidade"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "unidades_have_no_unidades"
+			        }
+			      ]
+			    },
+			    "unidade_has_co_unidade": {
+			      "Binding": {
+			        "ConceptualEntity": "unidade"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "unidade": {
+			          "Target": {
+			            "Entity": "unidade"
+			          }
+			        },
+			        "unidade.co_unidade": {
+			          "Target": {
+			            "Entity": "unidade.co_unidade"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "unidade"
+			            },
+			            "Object": {
+			              "Role": "unidade.co_unidade"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "unidades_have_co_unidades"
+			        }
+			      ]
+			    },
+			    "unidade_in_cidade": {
+			      "Binding": {
+			        "ConceptualEntity": "unidade"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "unidade": {
+			          "Target": {
+			            "Entity": "unidade"
+			          }
+			        },
+			        "unidade.cidade": {
+			          "Target": {
+			            "Entity": "unidade.cidade"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "unidade.cidade"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "unidade"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "unidade.cidade"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "unidades_are_in_cidades"
+			        }
+			      ]
+			    },
+			    "unidade_in_estado": {
+			      "Binding": {
+			        "ConceptualEntity": "unidade"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "unidade": {
+			          "Target": {
+			            "Entity": "unidade"
+			          }
+			        },
+			        "unidade.estado": {
+			          "Target": {
+			            "Entity": "unidade.estado"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "unidade.estado"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "unidade"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "unidade.estado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "unidades_are_in_estado"
+			        }
+			      ]
+			    },
+			    "unidade_in_país": {
+			      "Binding": {
+			        "ConceptualEntity": "unidade"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "unidade": {
+			          "Target": {
+			            "Entity": "unidade"
+			          }
+			        },
+			        "unidade.país": {
+			          "Target": {
+			            "Entity": "unidade.país"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "unidade.país"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "unidade"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "unidade.país"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "unidades_are_in_país"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_ano_de_ingresso_trimestre_has_pos_graduacao_ano_de_ingresso_mê": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao.ano_de_ingresso.trimestre": {
+			          "Target": {
+			            "Entity": "pos_graduacao.ano_de_ingresso.trimestre"
+			          }
+			        },
+			        "pos_graduacao.ano_de_ingresso.mê": {
+			          "Target": {
+			            "Entity": "pos_graduacao.ano_de_ingresso.mê"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao.ano_de_ingresso.trimestre"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.ano_de_ingresso.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_mê"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao.ano_de_ingresso.mê"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.ano_de_ingresso.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_have_trimestres"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "pos_graduacao.ano_de_ingresso.mê"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "pos_graduacao.ano_de_ingresso.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_are_in_trimestres"
+			        }
+			      ]
+			    },
+			    "pos_graduacao_ano_de_ingresso_mê_has_pos_graduacao_ano_de_ingresso_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "posGraduacao"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "pos_graduacao.ano_de_ingresso.mê": {
+			          "Target": {
+			            "Entity": "pos_graduacao.ano_de_ingresso.mê"
+			          }
+			        },
+			        "pos_graduacao.ano_de_ingresso.dia": {
+			          "Target": {
+			            "Entity": "pos_graduacao.ano_de_ingresso.dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao.ano_de_ingresso.mê"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.ano_de_ingresso.dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_have_dias"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "pos_graduacao.ano_de_ingresso.dia"
+			            },
+			            "Object": {
+			              "Role": "pos_graduacao.ano_de_ingresso.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dias_have_mê"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "pos_graduacao.ano_de_ingresso.dia"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "pos_graduacao.ano_de_ingresso.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dias_are_in_mê"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

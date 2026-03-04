@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "dashboard_especializacao_270226"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "8aa321c2-f25e-4b53-a70a-04117797a44a"
+  }
+}

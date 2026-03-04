@@ -1,0 +1,220 @@
+table posGraduacao
+	lineageTag: aa3c7b74-f5e3-4a2c-aab6-b52f57cd9d20
+
+	measure 'Relação Candidato/Vaga Pos' =
+			
+			DIVIDE(SUM('posGraduacao'[INSCRITOS]), SUM('posGraduacao'[VAGAS]))
+		lineageTag: a9e9b46d-58aa-4815-a63b-9114ed9a50e9
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	measure %ingressantes =
+			
+			DIVIDE(SUM('posGraduacao'[CONFIRMADOS]), SUM('posGraduacao'[VAGAS]))
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 839ebe3e-161f-48c2-ab8b-ee6c24fe1a55
+
+	measure %concluintes =
+			
+			DIVIDE(SUM('posGraduacao'[EGRESSOS]), SUM('posGraduacao'[CONFIRMADOS]))+0
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: b1de4a08-b2b1-44a5-ac20-12aa301ec6d6
+
+	column UNIDADE
+		dataType: int64
+		formatString: 0
+		lineageTag: 194a2c58-799b-4e95-9159-ea1bcb170b32
+		summarizeBy: none
+		sourceColumn: UNIDADE
+
+		annotation SummarizationSetBy = Automatic
+
+	column CURSO
+		dataType: string
+		lineageTag: cffd794b-8629-493d-91bb-8d92da2711d0
+		summarizeBy: none
+		sourceColumn: CURSO
+
+		annotation SummarizationSetBy = Automatic
+
+	column MODALIDADE
+		dataType: string
+		lineageTag: 2859c9e8-c4dc-4f5f-b1ba-867be7028a60
+		summarizeBy: none
+		sourceColumn: MODALIDADE
+
+		annotation SummarizationSetBy = Automatic
+
+	column VAGAS
+		dataType: int64
+		formatString: #,0
+		lineageTag: c9ec8484-5c0b-4677-b1d1-9b86a825aa2d
+		summarizeBy: sum
+		sourceColumn: VAGAS
+
+		annotation SummarizationSetBy = Automatic
+
+	column INSCRITOS
+		dataType: int64
+		formatString: #,0
+		lineageTag: 907664b6-8c7a-469a-94ca-4b80eaa9a63e
+		summarizeBy: sum
+		sourceColumn: INSCRITOS
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'INSCRITOS POR VAGA'
+		dataType: double
+		lineageTag: a160d0a4-e894-4fce-a511-8fd72404cde2
+		summarizeBy: sum
+		sourceColumn: INSCRITOS POR VAGA
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CONFIRMADOS
+		dataType: int64
+		formatString: 0
+		lineageTag: de42ca7a-0c6c-4726-b636-5a2589baaf9e
+		summarizeBy: sum
+		sourceColumn: CONFIRMADOS
+
+		annotation SummarizationSetBy = Automatic
+
+	column DOCENTES
+		dataType: int64
+		formatString: #,0
+		lineageTag: 8b864ad3-1295-4e9b-bebf-ee851080b099
+		summarizeBy: sum
+		sourceColumn: DOCENTES
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'POLO EAD'
+		dataType: string
+		lineageTag: 4d7372c4-5e92-41da-9a76-ff1debc47485
+		summarizeBy: none
+		sourceColumn: POLO EAD
+
+		annotation SummarizationSetBy = Automatic
+
+	column SEMESTRE
+		dataType: int64
+		formatString: 0
+		lineageTag: 9ef860e0-0a9d-4e54-b931-ca0146509ada
+		summarizeBy: sum
+		sourceColumn: SEMESTRE
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'CARGA HORÁRIA (H)'
+		dataType: int64
+		formatString: 0
+		lineageTag: f5c82350-d559-43f7-9a5d-0707ccabd134
+		summarizeBy: sum
+		sourceColumn: CARGA HORÁRIA (H)
+
+		annotation SummarizationSetBy = Automatic
+
+	column EGRESSOS
+		dataType: int64
+		formatString: 0
+		lineageTag: 19102051-5429-47a8-a780-cfaf0584805b
+		summarizeBy: sum
+		sourceColumn: EGRESSOS
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'PS COMPLEMENTAR'
+		dataType: string
+		lineageTag: e9803b2f-b28e-4dbe-b77d-6b7d34626827
+		summarizeBy: none
+		sourceColumn: PS COMPLEMENTAR
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'CURSO ATIVO'
+		dataType: string
+		lineageTag: ec2dab99-633a-49dc-bb14-e9abd22c8635
+		summarizeBy: none
+		sourceColumn: CURSO ATIVO
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ANO DE INGRESSO'
+		dataType: dateTime
+		formatString: yyyy
+		lineageTag: 70e97047-cac5-43fb-9fe7-fb62b06294bf
+		summarizeBy: none
+		sourceColumn: ANO DE INGRESSO
+
+		variation Variation
+			isDefault
+			relationship: a2e5d68e-021c-417b-b6c5-362c394c17cc
+			defaultHierarchy: LocalDateTable_7185581a-7d78-4fe8-9f4f-6c41323847a4.'Hierarquia de datas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+		annotation PBI_FormatHint = {"isDateTimeCustom":true}
+
+	column COTAS
+		dataType: string
+		lineageTag: 17824ce6-5860-438b-98c9-8c4ba2384423
+		summarizeBy: none
+		sourceColumn: COTAS
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Nome Curso Curto' =
+			
+			VAR Limite = 37
+			VAR NomeCompleto = posGraduacao[CURSO]
+			RETURN
+			    IF(
+			        LEN(NomeCompleto) > Limite,
+			        LEFT(NomeCompleto, Limite) & " [...]",
+			        NomeCompleto
+			    )
+		lineageTag: 963abe0d-62a7-44a5-8010-28d826f2040c
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition posGraduacao-89bc51a5-9e81-417c-9b00-61876a997fa4 = m
+		mode: import
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents("G:\Meu Drive\PG LATO SENSU\POWER Bi (lato sensu)\Novo Painel 2026\posGraduacao.xlsx"), null, true),
+				    Plan1_Sheet = Fonte{[Item="Plan1",Kind="Sheet"]}[Data],
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Plan1_Sheet, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"UNIDADE", Int64.Type}, {"CURSO", type text}, {"MODALIDADE", type text}, {"VAGAS", Int64.Type}, {"INSCRITOS", Int64.Type}, {"INSCRITOS POR VAGA", type number}, {"CONFIRMADOS", Int64.Type}, {"DOCENTES", Int64.Type}, {"POLO EAD", type any}, {"SEMESTRE", Int64.Type}, {"CARGA HORÁRIA (H)", Int64.Type}, {"EGRESSOS", Int64.Type}, {"PS COMPLEMENTAR", type text}, {"CURSO ATIVO", type text}, {"ANO DE INGRESSO", type date}}),
+				    #"Colocar Cada Palavra Em Maiúscula" = Table.TransformColumns(#"Tipo Alterado",{{"CURSO", Text.Proper, type text}, {"MODALIDADE", Text.Proper, type text}, {"PS COMPLEMENTAR", Text.Proper, type text}, {"CURSO ATIVO", Text.Proper, type text}, {"COTAS", Text.Proper, type text}}),
+				    #"Colunas Removidas" = Table.RemoveColumns(#"Colocar Cada Palavra Em Maiúscula",{"Column17", "Column18", "Column19", "Column20", "Column21", "Column22", "Column23", "Column24", "Column25", "Column26"}),
+				    #"Valor Substituído" = Table.ReplaceValue(#"Colunas Removidas"," E "," e ",Replacer.ReplaceText,{"CURSO"}),
+				    #"Valor Substituído1" = Table.ReplaceValue(#"Valor Substituído"," Na "," na ",Replacer.ReplaceText,{"CURSO"}),
+				    #"Valor Substituído2" = Table.ReplaceValue(#"Valor Substituído1"," De "," de ",Replacer.ReplaceText,{"CURSO"}),
+				    #"Valor Substituído3" = Table.ReplaceValue(#"Valor Substituído2"," Do "," do ",Replacer.ReplaceText,{"CURSO"}),
+				    #"Valor Substituído4" = Table.ReplaceValue(#"Valor Substituído3"," Da "," da ",Replacer.ReplaceText,{"CURSO"}),
+				    #"Valor Substituído5" = Table.ReplaceValue(#"Valor Substituído4"," Com "," com ",Replacer.ReplaceText,{"CURSO"}),
+				    #"Valor Substituído6" = Table.ReplaceValue(#"Valor Substituído5"," Em "," em ",Replacer.ReplaceText,{"CURSO"}),
+				    #"Valor Substituído7" = Table.ReplaceValue(#"Valor Substituído6"," À "," à ",Replacer.ReplaceText,{"CURSO"}),
+				    #"Valor Substituído8" = Table.ReplaceValue(#"Valor Substituído7"," Suas "," suas ",Replacer.ReplaceText,{"CURSO"}),
+				    #"Valor Substituído9" = Table.ReplaceValue(#"Valor Substituído8"," A "," a ",Replacer.ReplaceText,{"CURSO"}),
+				    #"Valor Substituído10" = Table.ReplaceValue(#"Valor Substituído9"," Eja"," EJA",Replacer.ReplaceText,{"CURSO"}),
+				    #"Valor Substituído11" = Table.ReplaceValue(#"Valor Substituído10"," Ept"," EPT",Replacer.ReplaceText,{"CURSO"}),
+				    #"Valor Substituído12" = Table.ReplaceValue(#"Valor Substituído11"," Ead"," EaD",Replacer.ReplaceText,{"CURSO"}),
+				    #"Linhas Filtradas" = Table.SelectRows(#"Valor Substituído12", each ([CURSO] <> null)),
+				    #"Texto Aparado" = Table.TransformColumns(#"Linhas Filtradas",{{"CURSO", Text.Trim, type text}}),
+				    #"Valor Substituído13" = Table.ReplaceValue(#"Texto Aparado"," Uab"," UAB",Replacer.ReplaceText,{"CURSO"}),
+				    #"Valor Substituído14" = Table.ReplaceValue(#"Valor Substituído13"," UAB"," EaD/UAB",Replacer.ReplaceText,{"CURSO"}),
+				    #"Valor Substituído15" = Table.ReplaceValue(#"Valor Substituído14"," EaD/Uab"," EaD/UAB",Replacer.ReplaceText,{"CURSO"})
+				in
+				    #"Valor Substituído15"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navegação
+

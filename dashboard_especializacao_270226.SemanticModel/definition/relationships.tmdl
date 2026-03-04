@@ -1,0 +1,9 @@
+relationship 24d7c3e8-6425-4499-8706-d74b78cb3e9a
+	fromColumn: posGraduacao.UNIDADE
+	toColumn: unidade.CO_UNIDADE
+
+relationship a2e5d68e-021c-417b-b6c5-362c394c17cc
+	joinOnDateBehavior: datePartOnly
+	fromColumn: posGraduacao.'ANO DE INGRESSO'
+	toColumn: LocalDateTable_7185581a-7d78-4fe8-9f4f-6c41323847a4.Date
+

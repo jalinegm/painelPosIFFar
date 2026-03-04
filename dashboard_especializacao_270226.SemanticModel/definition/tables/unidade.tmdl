@@ -1,0 +1,69 @@
+table unidade
+	lineageTag: 710fa21b-1d79-40f7-b669-9af185514280
+
+	column CO_UNIDADE
+		dataType: string
+		lineageTag: 67fcd102-49eb-4d81-9814-6b4d26068fe9
+		summarizeBy: none
+		sourceColumn: CO_UNIDADE
+
+		annotation SummarizationSetBy = Automatic
+
+	column NO_UNIDADE
+		dataType: string
+		lineageTag: 2db298de-68b5-4124-b23c-995f2020d9b8
+		summarizeBy: none
+		sourceColumn: NO_UNIDADE
+
+		annotation SummarizationSetBy = Automatic
+
+	column PAÍS
+		dataType: string
+		lineageTag: 2a654b52-4e0a-4698-ac11-b77487298d55
+		dataCategory: Country
+		summarizeBy: none
+		sourceColumn: PAÍS
+
+		annotation SummarizationSetBy = Automatic
+
+	column ESTADO
+		dataType: string
+		lineageTag: 601a6665-0f7d-45fc-a5df-3b1efe3cdace
+		dataCategory: StateOrProvince
+		summarizeBy: none
+		sourceColumn: ESTADO
+
+		annotation SummarizationSetBy = Automatic
+
+	column CIDADE
+		dataType: string
+		lineageTag: 9e29a7a0-eb00-4e14-8376-66052deb1460
+		dataCategory: City
+		summarizeBy: none
+		sourceColumn: CIDADE
+
+		annotation SummarizationSetBy = Automatic
+
+	partition unidade-dac599b8-c9a3-42e4-8e2f-7e6ee261c076 = m
+		mode: import
+		source =
+				let
+				    Fonte = Excel.Workbook(File.Contents("G:\Meu Drive\PG LATO SENSU\POWER Bi (lato sensu)\Novo Painel 2026\unidade.xlsx"), null, true),
+				    Plan1_Sheet = Fonte{[Item="Plan1",Kind="Sheet"]}[Data],
+				    #"Cabeçalhos Promovidos" = Table.PromoteHeaders(Plan1_Sheet, [PromoteAllScalars=true]),
+				    #"Tipo Alterado" = Table.TransformColumnTypes(#"Cabeçalhos Promovidos",{{"CO_UNIDADE", Int64.Type}, {"NO_UNIDADE", type text}, {"PAÍS", type text}, {"ESTADO", type text}, {"CIDADE", type text}, {"Column6", type any}, {"Column7", type any}}),
+				    #"Colunas Removidas" = Table.RemoveColumns(#"Tipo Alterado",{"Column6", "Column7"}),
+				    #"Tipo Alterado1" = Table.TransformColumnTypes(#"Colunas Removidas",{{"CO_UNIDADE", type text}}),
+				    #"Valor Substituído" = Table.ReplaceValue(#"Tipo Alterado1","SANTA ROSA, RS, BRASIL","SANTA ROSA",Replacer.ReplaceText,{"CIDADE"}),
+				    #"Colocar Cada Palavra Em Maiúscula" = Table.TransformColumns(#"Valor Substituído",{{"NO_UNIDADE", Text.Proper, type text}, {"PAÍS", Text.Proper, type text}, {"ESTADO", Text.Proper, type text}, {"CIDADE", Text.Proper, type text}}),
+				    #"Valor Substituído1" = Table.ReplaceValue(#"Colocar Cada Palavra Em Maiúscula","Rio Grande Do Sul","Rio Grande do Sul",Replacer.ReplaceText,{"ESTADO"}),
+				    #"Valor Substituído2" = Table.ReplaceValue(#"Valor Substituído1","São Vicente Do Sul","São Vicente do Sul",Replacer.ReplaceText,{"CIDADE"}),
+				    #"Valor Substituído3" = Table.ReplaceValue(#"Valor Substituído2","Campus São Vicente Do Sul","Campus São Vicente do Sul",Replacer.ReplaceText,{"NO_UNIDADE"}),
+				    #"Valor Substituído4" = Table.ReplaceValue(#"Valor Substituído3","Campus Júlio De Castilhos","Campus Júlio de Castilhos",Replacer.ReplaceText,{"NO_UNIDADE"})
+				in
+				    #"Valor Substituído4"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navegação
+

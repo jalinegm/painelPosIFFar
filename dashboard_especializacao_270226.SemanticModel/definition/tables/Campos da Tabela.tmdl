@@ -1,0 +1,50 @@
+table 'Campos da Tabela'
+	lineageTag: b1b48450-1e3d-44a0-85d9-e304e846e9b0
+
+	column 'Campos da Tabela'
+		lineageTag: 079ad9f5-b2fa-4548-87f7-60a4f4278f78
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Campos da Tabela Pedido'
+
+		relatedColumnDetails
+			groupByColumn: 'Campos da Tabela Campos'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Campos da Tabela Campos'
+		isHidden
+		lineageTag: 022e49c0-044e-40b9-ad3c-6214f8e5bec8
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Campos da Tabela Pedido'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Campos da Tabela Pedido'
+		isHidden
+		formatString: 0
+		lineageTag: 90a91c0a-075b-4688-9183-c5ad5496c7f1
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Campos da Tabela' = calculated
+		mode: import
+		source =
+				{
+				    ("Campus", NAMEOF('unidade'[NO_UNIDADE]), 0),
+				    ("Nome do Curso", NAMEOF('posGraduacao'[CURSO]), 1),
+				    ("Modalidade", NAMEOF('posGraduacao'[MODALIDADE]), 2),
+				    ("Ano de ingresso", NAMEOF('posGraduacao'[ANO DE INGRESSO]), 3)
+				}
+
+	annotation PBI_Id = 36a554f0b5ad4b8e8d2b218800abab0d
+
